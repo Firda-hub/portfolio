@@ -1,0 +1,251 @@
+* {
+    margin: 0%;
+    font-family: Georgia, 'Times New Roman', Times, serif ;
+ }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left:7% ;
+    padding-right: 7%;
+    padding-top: 0%;
+}
+
+header img {
+    width: 100px;   
+}
+ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+a {
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #fff;
+}
+
+.cake {
+    background-image: url(images/6159ef7e7d713b9d98c7bc96e3b77451.jpg);
+    background-color: rgba(104, 101, 101, 0.5);
+    padding: 13% 0% 13% 0%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:top;
+    color: rgb(255, 255, 255);
+    text-align: center;   
+    margin-top: -09%;
+    
+}
+
+.first {
+    font-size: 30px;
+    font-style: italic;
+    padding-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.second {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    padding-bottom: 80px;
+    color: white;
+}
+button {
+    background-color: rgba(238, 231, 166, 0.979);
+    border: none;
+    padding: 10px 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(163, 14, 9);
+    border-radius: 5px;
+    font-size: 20px;
+}
+.section {
+    padding-left: 5%;
+    padding-right: 5%;
+}
+.offer {
+    text-align: center;
+    padding-top: 50px;
+}
+.services {
+    gap: 150px;
+    display: flex;
+    text-align: center;
+    padding: 10%;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}  
+
+/* portfolio */
+.head {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.port{
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    text-align: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 30px;
+    
+}
+.Portfolio {
+    background-color: rgb(252, 232, 196);
+    color:rgb(190, 7, 7) ;
+}
+
+/* About */
+.back {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.About {
+    padding:60px 20px
+}
+.timeline {
+    max-width:700px; 
+    margin:30px auto; 
+    padding:20px 0;
+}
+.event {
+    display:flex;
+    width:50%;
+    padding:26px 18px;
+    position:relative;
+}
+.left {
+    display: flex;
+    margin-right:auto; 
+    justify-content:flex-end; 
+    text-align:right;
+}
+.right {
+    margin-left:auto; 
+    text-align:left
+}
+  
+.event img {
+    width:120px; 
+    height:120px; 
+    border-radius:50%; 
+    object-fit:cover
+}
+
+/* team */
+.our {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.team{
+    background:#e6e7e7; 
+    padding:44px 20px}
+.team .row{
+    display:flex; 
+    justify-content:center;
+    gap:30px; 
+    flex-wrap:wrap;
+}
+.radius{
+    width:220px; 
+    text-align:center
+}
+.radius img{
+    display: flex;
+    justify-content: center;
+    width:220px; 
+    height:220px; 
+    border-radius:50%; 
+    
+}
+.member h4{
+  margin:8px 0 4px; 
+  font-family:'Montserrat'
+}
+.member p{
+    margin:0; 
+    color:#666; 
+    font-size:14px
+}
+.radius {
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+    text-align: center;
+    padding-left: 20%;
+    padding-right: 15%;
+    padding-bottom: 30px;
+    border-radius: 50%;
+    object-fit:cover
+}
+    
+
+/* contact */
+.contact {
+    background:#1f2326;
+    color:#fff;
+    padding:52px 20px 80px;
+    position:relative;
+    
+}
+.contact {
+    background-image: url(.images/45c08695ac7400476965367aababdd3b.jpg); 
+    background-size:cover; 
+    background-position: center;
+    color: rgba(104, 101, 101, 0.5);
+     
+}
+
+.contact form{
+flex:1; 
+min-width:300px
+
+}
+form {
+    text-align:right;
+}
+.contact .info{
+flex:1; 
+color:#ddd; 
+min-width:260px
+}
+form{
+display:block; 
+width:100%;
+margin-bottom:12px;
+}
+
+textarea{
+width:50%; 
+padding:12px; 
+border-radius:4px; 
+border:1px solid rgba(255,255,255,0.12);
+background:rgba(255,255,255,0.03); 
+color:#fff; 
+font-size:14px;
+}
+textarea{
+background-color: white;
+min-height:150px; 
+resize:vertical
+}
+.send-btn{
+background-color: white;
+color:#9a10a7; 
+padding:12px 18px; 
+border-radius:6px; 
+font-weight:700; 
+border:none; 
+cursor:pointer
+}
+footer{
+padding:18px 0; 
+text-align:center; 
+color:#999; 
+font-size:13px
+}
+
